@@ -1,0 +1,15 @@
+user story
+devops,push
+genAI,coding agent->fetch
+
+even:
+recording->
+
+##### Lab 2
+zero shot
+few shot
+COT
+Prompt caching
+make tools and bind with llm
+
+- screen having recording button,speech record then transcript
